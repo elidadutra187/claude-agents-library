@@ -1,8 +1,22 @@
-<p align="center">
+<div align="center">
   <strong>φ</strong>
-</p>
+  <h1>Claude Agents Library</h1>
+  <p><em>Library of specialized Claude agents for orchestrating complex workflows</em></p>
+  <p>
+    <a href="https://github.com/elidadutra187/claude-agents-library">Repository</a> ·
+    <a href="https://github.com/elidadutra187">GitHub Profile</a>
+  </p>
+</div>
 
-# Claude Agents Library
+
+## Positioning
+
+This repository is part of the `φ` portfolio by [Élida Dutra](https://github.com/elidadutra187), focused on practical systems for e-commerce, automation, analytics, content generation and growth operations.
+
+**Repository:** [elidadutra187/claude-agents-library](https://github.com/elidadutra187/claude-agents-library)  
+**GitHub:** [https://github.com/elidadutra187](https://github.com/elidadutra187)  
+**Purpose:** Library of specialized Claude agents for orchestrating complex workflows
+
 
 > Library of specialized Claude agents for orchestrating complex workflows
 
@@ -125,3 +139,10 @@ MIT
   <strong>φ</strong><br>
   <em>Building intelligent systems at the intersection of marketing, data, and AI</em>
 </p>
+
+<div align="center">
+  <strong>φ</strong>
+  <br />
+  <sub>Built and maintained by <a href="https://github.com/elidadutra187">Élida Dutra</a>.</sub>
+</div>
+
