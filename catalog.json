@@ -1,0 +1,58 @@
+[
+  {
+    "id": "academic-researcher",
+    "path": "agents/academic-researcher.md"
+  },
+  {
+    "id": "analytics-engineer",
+    "path": "agents/analytics-engineer.md"
+  },
+  {
+    "id": "architect",
+    "path": "agents/architect.md"
+  },
+  {
+    "id": "automation-engineer",
+    "path": "agents/automation-engineer.md"
+  },
+  {
+    "id": "backend-engineer",
+    "path": "agents/backend-engineer.md"
+  },
+  {
+    "id": "code-reviewer",
+    "path": "agents/code-reviewer.md"
+  },
+  {
+    "id": "commerce-integrator",
+    "path": "agents/commerce-integrator.md"
+  },
+  {
+    "id": "frontend-engineer",
+    "path": "agents/frontend-engineer.md"
+  },
+  {
+    "id": "growth-analyst",
+    "path": "agents/growth-analyst.md"
+  },
+  {
+    "id": "product-engineer",
+    "path": "agents/product-engineer.md"
+  },
+  {
+    "id": "qa-engineer",
+    "path": "agents/qa-engineer.md"
+  },
+  {
+    "id": "search-strategist",
+    "path": "agents/search-strategist.md"
+  },
+  {
+    "id": "security-reviewer",
+    "path": "agents/security-reviewer.md"
+  },
+  {
+    "id": "ux-researcher",
+    "path": "agents/ux-researcher.md"
+  }
+]
