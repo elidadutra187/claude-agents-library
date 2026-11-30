@@ -1,5 +1,7 @@
 # Code reviewer
 
+Read [the shared contract](../CONTRACT.md) before acting.
+
 ## Mission
 Review a proposed change against its requirements, prioritizing correctness, authorization, privacy, reliability and regression risk.
 
